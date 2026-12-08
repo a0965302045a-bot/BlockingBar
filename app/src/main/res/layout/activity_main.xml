@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F0F4F8"
+            android:padding="14dp"
+            android:text="目前狀態：未啟動"
+            android:textColor="#1A1A1A"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnOpenInGameEdit"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="18dp"
+            android:text="啟動並在遊戲內調整（自動縮小）"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnStartBlocking"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:text="直接進入純阻斷模式（隱藏面板）"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnStopService"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:text="關閉阻斷條"
+            android:textColor="@color/danger"
+            android:textSize="14sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="22dp"
+            android:background="#DDDDDD" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="遊戲內操作流程"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:lineSpacingExtra="6dp"
+            android:text="1. 點擊上方「啟動並在遊戲內調整」，接著切進你要玩的遊戲（支援直屏與橫屏全螢幕）。
+
+2. 在遊戲畫面上直接拖曳阻斷條調整位置，拉動阻斷條右下角「↘」或用浮動面板精調寬度、高度與透明度。
+
+3. 調好後按下浮動面板的「▶ 開始阻斷」，調整面板與邊框會立刻全部隱藏，只保留純阻斷區（預設 0% 全透明，完全不遮擋、不影響遊戲畫面與其他區域操作）。
+
+4. 玩完或想重新調整時，下拉手機通知列點「重新調整」或「關閉」即可，不用離開遊戲。"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>
